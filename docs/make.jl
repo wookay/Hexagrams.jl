@@ -14,6 +14,7 @@ makedocs(
     authors = "WooKyoung Noh",
     pages = Any[
         "Home" => "index.md",
+        "Background Knowledge" => [
         "Octahedral Symmetry" => "OctahedralSymmetry.md",
         "Dominant Frequency" => "DominantFrequency.md",
         "Symmetry-Governed Transformer" => "Symmetry-GovernedTransformer.md",
@@ -26,5 +27,6 @@ makedocs(
         "Orchestrated Objective Reduction (Orch-OR)" => "OrchestratedObjectiveReduction.md",
         "Quantum Biology" => "QuantumBiology.md",
         "Synchronicity" => "Synchronicity.md",
+        ]
     ],
 )
