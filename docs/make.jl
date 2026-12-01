@@ -27,6 +27,7 @@ makedocs(
         "Orchestrated Objective Reduction (Orch-OR)" => "OrchestratedObjectiveReduction.md",
         "Quantum Biology" => "QuantumBiology.md",
         "Synchronicity" => "Synchronicity.md",
+        "Double Helix" => "DoubleHelix.md",
         ]
     ],
 )
