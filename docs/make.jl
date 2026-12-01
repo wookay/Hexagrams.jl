@@ -25,5 +25,6 @@ makedocs(
         "Synaptic Plasticity" => "SynapticPlasticity.md",
         "Orchestrated Objective Reduction (Orch-OR)" => "OrchestratedObjectiveReduction.md",
         "Quantum Biology" => "QuantumBiology.md",
+        "Synchronicity" => "Synchronicity.md",
     ],
 )
