@@ -13,7 +13,7 @@ import Hecke # https://github.com/thofma/Hecke.jl
 
 using Test
 using Random
-using .AbstractAlgebra: @attributes, @req
+using .AbstractAlgebra: @attributes, @req, pretty, LowercaseOff, Indent, Lowercase, is_unicode_allowed, Dedent, block_diagonal_matrix
 using .Hecke.Nemo: ZZMatrix, QQMatrix, Group, GroupElem, IntegerUnion, @show_name, @show_special, @attr, RationalUnion, @enable_all_show_via_expressify, ConformanceTests, @show_special_elem
 using .Hecke.Nemo: diagonal_matrix, ZZ, nrows, matrix, QQ
 using .Hecke.Nemo: RationalUnionOrPtr, IntegerUnionOrPtr
@@ -25,5 +25,11 @@ include(normpath(oscar_path, "src/LieTheory/LieTheory.jl"))
 
 R = root_system(:B, 2)
 @test rank(R) == 2
+
+cm = cartan_matrix(R)
+@test cm == cartan_matrix((:B, 2))
+
+W = weyl_group(R)
+@test W isa WeylGroup
 
 end # module test_Oscar_RootSystem
