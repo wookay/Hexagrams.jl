@@ -28,6 +28,7 @@ makedocs(
         "Quantum Biology" => "QuantumBiology.md",
         "Synchronicity" => "Synchronicity.md",
         "Double Helix" => "DoubleHelix.md",
+        "Looped Weight-Space Programming" => "LoopedWeightSpaceProgramming.md",
         ]
     ],
 )
